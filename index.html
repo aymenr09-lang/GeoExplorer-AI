@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeoExplorer AI</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+  <header>
+    <h1>🌍 GeoExplorer AI</h1>
+    <p>Explore the world. Discover every path.</p>
+  </header>
+
+  <main>
+    <section class="search-panel">
+      <h2>Plan your adventure</h2>
+
+      <label>Starting location</label>
+      <input id="start" placeholder="e.g. Setif, Algeria">
+
+      <label>Destination</label>
+      <input id="destination" placeholder="e.g. Bordj Bou Arreridj">
+
+      <label>Travel mode</label>
+      <select id="mode">
+        <option value="foot">Walking</option>
+        <option value="bicycle">Cycling</option>
+        <option value="car">Driving</option>
+      </select>
+
+      <button id="searchBtn">Explore route</button>
+      <p id="message">Your next adventure starts here.</p>
+    </section>
+
+    <section class="map-panel">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>GeoExplorer AI © 2026 | Powered by OpenStreetMap</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
